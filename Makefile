@@ -21,7 +21,7 @@ all: $(ALL_VERSIONS)
 install: all
 	@rm -rf $(PREFIX)/lib64
 	@mkdir -p $(PREFIX)/lib64
-	cp L1TNNVtx_Pattern_Model_*.so $(PREFIX)/lib64
+	cp L1TNNVtx_Pattern_Model_*.so L1TNNVtx_Weight_Model_*.so L1TNNVtx_Assoc_Model_*.so $(PREFIX)/lib64
 
 %.so:
 	$(MAKE) -C $(@D) INCLUDES="$(INCLUDES)" LD_FLAGS="$(LD_FLAGS)" CXXFLAGS="$(CXXFLAGS)"
